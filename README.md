@@ -20,65 +20,6 @@
 
 ## 🚀 Featured Project: [Banking System](https://github.com/xrodex/Bank-Management-System-CPP)
 
-A console-based banking application in C++ with **36 classes** across `Lib`, `Core`, `UI` and `Currency Exchange` modules, and one unified console design across every screen.
-
-<p align="center">
-  <a href="https://github.com/xrodex/Bank-Management-System-CPP">
-  </a>
-</p>
-
-### 📈 How it evolved
-
-```
-v1  Single procedural file
- ↓  split into functions
-v2  Classes for Client / User
- ↓  separated logic from UI
-v3  Layered architecture (Lib → Core → UI)
- ↓  added Currency Exchange + ATM modules
-v4  Permissions, logs, PIN lock, daily limits
-```
-
-### ✨ What it does
-### 🖥️ Real output
-
-```text
-+==============================================================+
-|                        BANKING SYSTEM                        |
-+--------------------------------------------------------------+
-|                        MINI STATEMENT                        |
-+--------------------------------------------------------------+
-| User : admin                 Date : 6/12/2026                |
-+==============================================================+
-
-+------------+----------+----------+------------+--------------+
-| Date       | Time     | Type     |     Amount |      Balance |
-+------------+----------+----------+------------+--------------+
-| 6/12/2026  | 18:24:33 | Withdraw |      40.00 |      5410.00 |
-| 6/12/2026  | 18:24:33 | Deposit  |     250.00 |      5450.00 |
-+------------+----------+----------+------------+--------------+
-
-  Current Balance : $5410.00
-```
-
-| Area | Highlights |
-|---|---|
-| **Clients** | Add, list, update, delete, find |
-| **Transactions** | Deposit, withdraw, transfers with a Transfer Log |
-| **Users & access** | Bitmask permissions, Login Register, limited login attempts |
-| **ATM** | Mini Statement, PIN lock after 3 attempts, daily withdrawal limit |
-| **Currency Exchange** | Search by code/country, rate updates, calculator |
-
-### 🧠 Design decisions
-
-- **Why bitmask permissions?** One integer stores all of a user's access rights, and checking a permission is a single bitwise operation. It's compact, fast, and easy to extend.
-- **Why layers?** Most screens call the Core classes and never touch files. The ATM screen still reads and writes its own files, and moving that into Core is on my roadmap before switching to SQLite.
-- **Why template-based input validation?** One reusable validator for int, double and string instead of copy-pasted checks on every screen.
-
-👉 [View the project](https://github.com/xrodex/Bank-Management-System-CPP)
-
----
-
 ## 🛠️ Technical Focus
 
 | | |
