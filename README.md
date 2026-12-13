@@ -4,10 +4,6 @@
   <b>Software Engineering Student · C++ · Backend</b>
 </p>
 
-<p align="center">
-  <i>I started with a single C++ file that did everything.<br>
-  Now I have a 36-class banking system, and I'm still refactoring it.</i>
-</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/elsherifdev/">
