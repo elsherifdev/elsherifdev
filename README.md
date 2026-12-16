@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Mahmoud EL Sherif 👋</h1>
+<h1 align="center">Hi, I'm Mahmoud Sharif 👋</h1>
 
 <p align="center">
   <b>Software Engineering Student · C++ · Backend</b>
