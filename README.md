@@ -10,7 +10,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   &nbsp;
-  <a href="https://github.com/elsherifdev">
+  <a href="https://github.com/moudsharif">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
 </p>
@@ -18,7 +18,7 @@
 
 ---
 
-## 🚀 Featured Project: [Banking System](https://github.com/xrodex/Bank-Management-System-CPP)
+## 🚀 Featured Project: [Banking System](https://github.com/moudsharif/Bank-Management-System-CPP)
 
 ## 🛠️ Technical Focus
 
